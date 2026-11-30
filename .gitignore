@@ -1,0 +1,32 @@
+node_modules
+dist
+dist-ssr
+.dev
+.env
+.env.local
+.env.*.local
+*.local
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.tsbuildinfo
+
+# Expo / mobile local artifacts
+mobile/.expo/
+mobile/.git/
+mobile/.git.local-backup/
+.expo/
+
+# Build/test caches
+coverage/
+*.log
+
+# Native signing and credential files
+*.jks
+*.keystore
+*.p8
+*.p12
+*.key
+*.mobileprovision

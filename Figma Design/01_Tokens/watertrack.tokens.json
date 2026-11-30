@@ -1,0 +1,244 @@
+{
+  "name": "WaterTrack Mobile",
+  "version": "1.0.0",
+  "source": "D:/TRICODYN/mobile",
+  "reference": "Expo SDK 58 · React Native 0.88.1",
+  "frame": {
+    "width": 390,
+    "height": 844,
+    "borderRadius": 0
+  },
+  "typography": [
+    {
+      "name": "h1",
+      "size": 28,
+      "line": 34,
+      "weight": 800,
+      "letterSpacing": -0.4
+    },
+    {
+      "name": "h2",
+      "size": 22,
+      "line": 28,
+      "weight": 800,
+      "letterSpacing": -0.2
+    },
+    {
+      "name": "h3",
+      "size": 17,
+      "line": 23,
+      "weight": 700,
+      "letterSpacing": 0
+    },
+    {
+      "name": "body",
+      "size": 15,
+      "line": 22,
+      "weight": 400,
+      "letterSpacing": 0
+    },
+    {
+      "name": "small",
+      "size": 13,
+      "line": 19,
+      "weight": 400,
+      "letterSpacing": 0
+    },
+    {
+      "name": "caption",
+      "size": 11,
+      "line": 16,
+      "weight": 700,
+      "letterSpacing": 0.5,
+      "uppercase": true
+    },
+    {
+      "name": "label",
+      "size": 12,
+      "line": 17,
+      "weight": 700,
+      "letterSpacing": 0
+    },
+    {
+      "name": "mono",
+      "size": 13,
+      "line": 19,
+      "weight": 600,
+      "letterSpacing": 0,
+      "mono": true
+    }
+  ],
+  "spacing": [
+    2,
+    4,
+    6,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    32,
+    38,
+    40,
+    44,
+    52,
+    60
+  ],
+  "radii": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    16,
+    20,
+    22,
+    28,
+    999
+  ],
+  "fonts": {
+    "body": "System (iOS: SF Pro / Android: Roboto). Figma reference: Inter.",
+    "mono": "Menlo / monospace",
+    "icons": "Ionicons.ttf"
+  },
+  "colors": {
+    "light": {
+      "bg": "#F5F8FB",
+      "paper": "#FFFFFF",
+      "card": "#FFFFFF",
+      "ink": "#0F1F2E",
+      "text": "#334E68",
+      "muted": "#627D98",
+      "faint": "#829AB1",
+      "line": "#D9E2EC",
+      "lineSoft": "#EDF2F7",
+      "water": "#0288D1",
+      "waterDark": "#01579B",
+      "waterSoft": "#E6F4FB",
+      "waterTint": "#F1F9FE",
+      "safe": "#2E7D32",
+      "safeSoft": "#E8F5E9",
+      "caution": "#B26A00",
+      "cautionSoft": "#FFF4E5",
+      "danger": "#C62828",
+      "dangerSoft": "#FDECEA",
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "overlay": "rgba(15,31,46,0.48)",
+      "shadow": "rgba(15,31,46,0.10)"
+    },
+    "dark": {
+      "bg": "#081826",
+      "paper": "#0F2436",
+      "card": "#0F2436",
+      "ink": "#EAF3FA",
+      "text": "#CFE0EC",
+      "muted": "#9FB6C9",
+      "faint": "#7E99AD",
+      "line": "#1E3A4F",
+      "lineSoft": "#163044",
+      "water": "#4FC3F7",
+      "waterDark": "#81D4FA",
+      "waterSoft": "#10364A",
+      "waterTint": "#0B2A3C",
+      "safe": "#81C784",
+      "safeSoft": "#123A22",
+      "caution": "#FFB74D",
+      "cautionSoft": "#3A2A10",
+      "danger": "#EF9A9A",
+      "dangerSoft": "#3A1717",
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "overlay": "rgba(0,0,0,0.65)",
+      "shadow": "rgba(0,0,0,0.35)"
+    },
+    "wireframe": {
+      "bg": "#F7F8FA",
+      "paper": "#FFFFFF",
+      "card": "#FFFFFF",
+      "ink": "#3B424A",
+      "text": "#59626C",
+      "muted": "#858F99",
+      "faint": "#AEB6BF",
+      "line": "#C9D0D8",
+      "lineSoft": "#EDF0F3",
+      "water": "#87929D",
+      "waterDark": "#59626C",
+      "waterSoft": "#EEF1F4",
+      "waterTint": "#F7F8FA",
+      "safe": "#7C8792",
+      "safeSoft": "#EEF1F4",
+      "caution": "#7C8792",
+      "cautionSoft": "#F1F3F5",
+      "danger": "#7C8792",
+      "dangerSoft": "#F1F3F5",
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "overlay": "rgba(0,0,0,0.3)",
+      "shadow": "transparent"
+    }
+  },
+  "components": {
+    "card": {
+      "radius": 16,
+      "borderWidth": 1,
+      "padding": 16,
+      "shadow": "0 4 12 rgba(15,31,46,0.10)"
+    },
+    "button": {
+      "radius": 12,
+      "heights": {
+        "sm": 38,
+        "md": 46,
+        "lg": 54
+      },
+      "fontSizes": {
+        "sm": 13,
+        "md": 14,
+        "lg": 16
+      }
+    },
+    "input": {
+      "radius": 12,
+      "minHeight": 46,
+      "multilineMinHeight": 104
+    },
+    "badge": {
+      "radius": 999,
+      "height": 22
+    },
+    "chip": {
+      "radius": 999,
+      "height": 34
+    },
+    "header": {
+      "height": 64,
+      "topSafeArea": 47
+    },
+    "tabBar": {
+      "height": 83,
+      "items": {
+        "resident": 5,
+        "bhw": 5,
+        "admin": 6
+      },
+      "labelSizes": {
+        "five": 10,
+        "six": 9
+      }
+    },
+    "screen": {
+      "paddingHorizontal": 16,
+      "paddingTop": 16,
+      "gap": 16
+    }
+  }
+}

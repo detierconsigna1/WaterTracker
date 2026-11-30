@@ -1,0 +1,96 @@
+import { AppError } from '@/data/types';
+import type { TranslationKey } from '@/i18n';
+
+type Translate = (key: TranslationKey, vars?: Record<string, string | number>) => string;
+
+const CODE_TO_KEY: Record<string, TranslationKey> = {
+  invalid_credentials: 'auth.invalidCredentials',
+  suspended: 'auth.accountSuspended',
+  account_suspended: 'auth.accountSuspended',
+  pending_approval: 'auth.pendingApproval',
+  phone_invalid: 'auth.phoneInvalid',
+  mobile_taken: 'auth.mobileTaken',
+  email_taken: 'auth.emailTaken',
+  password_short: 'auth.passwordShort',
+  purok_required: 'auth.purokRequired',
+  consent_required: 'auth.consentRequired',
+  otp_invalid: 'auth.otpInvalid',
+  otp_expired: 'auth.otpExpired',
+  rated_today: 'rate.alreadyError',
+  profile_incomplete: 'rate.householdMissing',
+  note_too_long: 'rate.noteTooLong',
+  not_configured: 'error.notConfigured',
+  source_name_required: 'source.formRequired',
+  source_purok_required: 'source.formRequired',
+  source_coords_invalid: 'source.formCoordsInvalid',
+  source_missing: 'source.notFound',
+  source_outside_purok: 'test.outsidePurok',
+  not_admin: 'source.adminOnly',
+  not_staff: 'test.staffOnly',
+  test_required: 'test.required',
+  test_ph_invalid: 'test.invalidPh',
+  test_number_invalid: 'test.invalidNumber',
+  test_remarks_too_long: 'test.remarksTooLong',
+  incident_category_required: 'report.categoryRequired',
+  incident_description_required: 'report.descriptionRequired',
+  incident_description_too_long: 'report.descriptionTooLong',
+  incident_purok_missing: 'report.purokMissing',
+  incident_missing: 'report.notFound',
+  incident_not_allowed: 'report.notAllowed',
+  incident_invalid_transition: 'report.invalidTransition',
+  incident_invalid_action: 'report.invalidAction',
+  incident_assignee_invalid: 'report.assigneeInvalid',
+  incident_assignee_purok: 'report.assigneePurok',
+  incident_remark_required: 'report.updateRequired',
+  incident_remark_too_long: 'report.updateTooLong',
+  incident_not_reporter: 'report.onlyReporter',
+  incident_not_resolved: 'report.notResolved',
+  incident_resolution_note: 'report.resolveRequired',
+  incident_invalid_urgency: 'report.invalidAction',
+  outage_title_required: 'outage.formTitleRequired',
+  outage_title_too_long: 'outage.formTitleTooLong',
+  outage_start_invalid: 'outage.formStartInvalid',
+  outage_eta_invalid: 'outage.formEtaInvalid',
+  outage_reason_too_long: 'outage.formReasonTooLong',
+  outage_admin_only: 'outage.adminOnly',
+  outage_missing: 'outage.notFound',
+  outage_closed: 'outage.cancelledNotice',
+  outage_note_too_long: 'outage.noteTooLong',
+  station_name_required: 'station.formRequired',
+  station_purok_required: 'station.formRequired',
+  station_permit_invalid: 'station.formPermitInvalid',
+  station_coords_invalid: 'station.formCoordsInvalid',
+  station_admin_only: 'station.adminOnly',
+  station_missing: 'station.notFound',
+  station_code_taken: 'station.formCodeTaken',
+  station_staff_only: 'station.staffOnly',
+  station_outside_purok: 'station.outsidePurok',
+  station_checklist_required: 'station.checklistRequired',
+  sanitation_date_required: 'sanitation.dateRequired',
+  sanitation_toilet_required: 'sanitation.toiletRequired',
+  sanitation_desludge_future: 'sanitation.desludgeFuture',
+  sanitation_notes_too_long: 'sanitation.notesTooLong',
+  sanitation_staff_only: 'sanitation.staffOnly',
+  sanitation_household_missing: 'sanitation.householdNotFound',
+  sanitation_outside_purok: 'sanitation.outsidePurok',
+  health_staff_only: 'health.staffOnly',
+  health_purok_required: 'health.formPurokRequired',
+  health_outside_purok: 'health.formOutsidePurok',
+  health_illness_required: 'health.formIllnessRequired',
+  health_age_required: 'health.formAgeRequired',
+  health_week_invalid: 'health.formWeekInvalid',
+  health_count_invalid: 'health.formCountInvalid',
+  health_notes_too_long: 'health.formNotesTooLong',
+  analytics_admin_only: 'analytics.adminOnly',
+};
+
+/** Translate a repository/AppError into a sentence the user can act on. */
+export function messageForError(error: unknown, t: Translate): string {
+  if (error instanceof AppError) {
+    const key = CODE_TO_KEY[error.code];
+    if (key) return t(key);
+    return error.message;
+  }
+  if (error instanceof Error && error.message) return error.message;
+  return t('error.generic');
+}

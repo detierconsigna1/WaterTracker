@@ -1,0 +1,473 @@
+{
+  "generatedAt": "2026-10-26T11:20:28.323Z",
+  "meta": {
+    "name": "WaterTrack · Barangay San Isidro",
+    "version": "1.0.0",
+    "device": {
+      "mobile": "390 × 844",
+      "desktop": "1440 × 900"
+    },
+    "palette": {
+      "water": "#0288D1",
+      "waterDark": "#01579B",
+      "ink": "#0F1F2E",
+      "bg": "#F5F8FB",
+      "safe": "#2E7D32",
+      "caution": "#B26A00",
+      "danger": "#C62828"
+    }
+  },
+  "screens": [
+    {
+      "id": "welcome",
+      "role": "public",
+      "title": "Welcome / onboarding",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 495,
+      "visibleHeight": 756,
+      "overflow": 0
+    },
+    {
+      "id": "login",
+      "role": "public",
+      "title": "Log in",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 494,
+      "visibleHeight": 756,
+      "overflow": 0
+    },
+    {
+      "id": "register",
+      "role": "public",
+      "title": "Create account",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 640,
+      "visibleHeight": 756,
+      "overflow": 0
+    },
+    {
+      "id": "otp",
+      "role": "public",
+      "title": "Verify OTP",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 364,
+      "visibleHeight": 756,
+      "overflow": 0
+    },
+    {
+      "id": "pending",
+      "role": "public",
+      "title": "Pending approval",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 518,
+      "visibleHeight": 756,
+      "overflow": 0
+    },
+    {
+      "id": "resident-home",
+      "role": "resident",
+      "title": "Home",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 697,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-pulse",
+      "role": "resident",
+      "title": "Water pulse / rate water",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 597,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-map",
+      "role": "resident",
+      "title": "Purok map",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 513,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-report",
+      "role": "resident",
+      "title": "Report a problem",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 701,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-reports",
+      "role": "resident",
+      "title": "My reports",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 570,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-report-detail",
+      "role": "resident",
+      "title": "Report detail / timeline",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 689,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-sources",
+      "role": "resident",
+      "title": "Water sources",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 538,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-source-detail",
+      "role": "resident",
+      "title": "Source detail",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 628,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-stations",
+      "role": "resident",
+      "title": "Refilling stations",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 454,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-station-detail",
+      "role": "resident",
+      "title": "Station detail",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 591,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-outages",
+      "role": "resident",
+      "title": "Outage board",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 673,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-sanitation",
+      "role": "resident",
+      "title": "Sanitation scorecard",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 634,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-health",
+      "role": "resident",
+      "title": "Health & water",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 699,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-advisories",
+      "role": "resident",
+      "title": "Advisories / emergency mode",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 516,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-notifications",
+      "role": "resident",
+      "title": "Notification center",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 532,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "resident-profile",
+      "role": "resident",
+      "title": "Profile & settings",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 496,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-dashboard",
+      "role": "bhw",
+      "title": "BHW dashboard",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 645,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-tasks",
+      "role": "bhw",
+      "title": "Tasks & incidents",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 626,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-scan",
+      "role": "bhw",
+      "title": "Scan source QR",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 554,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-source-test",
+      "role": "bhw",
+      "title": "Log a source test",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 633,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-station-inspect",
+      "role": "bhw",
+      "title": "Inspect a refilling station",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 666,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-survey",
+      "role": "bhw",
+      "title": "Sanitation survey",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 687,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "bhw-health",
+      "role": "bhw",
+      "title": "Health watch",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 655,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "shared-sync",
+      "role": "shared",
+      "title": "Offline & sync",
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "contentHeight": 651,
+      "visibleHeight": 704,
+      "overflow": 0
+    },
+    {
+      "id": "admin-notifications",
+      "role": "shared",
+      "title": "Notification center · admin",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 465,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-dashboard",
+      "role": "admin",
+      "title": "Barangay overview",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 759,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-reports",
+      "role": "admin",
+      "title": "Analytics & reports",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 756,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-incidents",
+      "role": "admin",
+      "title": "Incident queue",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 692,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-incident-detail",
+      "role": "admin",
+      "title": "Incident detail / triage",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 653,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-sources",
+      "role": "admin",
+      "title": "Water sources",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 700,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-stations",
+      "role": "admin",
+      "title": "Refilling stations",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 625,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-outages",
+      "role": "admin",
+      "title": "Outage board",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 544,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-sanitation",
+      "role": "admin",
+      "title": "Sanitation scorecards",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 733,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-health",
+      "role": "admin",
+      "title": "Health correlation",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 733,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-users",
+      "role": "admin",
+      "title": "Users & approvals",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 730,
+      "visibleHeight": 760,
+      "overflow": 0
+    },
+    {
+      "id": "admin-settings",
+      "role": "admin",
+      "title": "Barangay settings",
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "contentHeight": 639,
+      "visibleHeight": 760,
+      "overflow": 0
+    }
+  ]
+}

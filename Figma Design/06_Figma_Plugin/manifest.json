@@ -1,0 +1,9 @@
+{
+  "name": "WaterTrack Design Importer",
+  "id": "watertrack-design-importer",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ]
+}

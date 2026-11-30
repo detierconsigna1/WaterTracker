@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WaterTrack · UI/UX Wireframes</title>
+  <meta name="description" content="Complete grayscale UI/UX wireframe board for WaterTrack — resident, BHW and barangay admin screens." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="board-header">
+    <div class="board-header-inner">
+      <div class="brand-lockup">
+        <div class="brand-mark">W</div>
+        <div>
+          <h1>WaterTrack · UI/UX wireframes</h1>
+          <p>Mobile-first resident &amp; BHW PWA · desktop barangay admin console · <span id="screen-count">—</span></p>
+        </div>
+      </div>
+      <div class="board-controls">
+        <span class="control-label">Role</span>
+        <div class="segmented-control" role="group" aria-label="Filter by role">
+          <button class="is-active" data-role-filter="all">All</button>
+          <button data-role-filter="public">Public</button>
+          <button data-role-filter="resident">Resident</button>
+          <button data-role-filter="bhw">BHW</button>
+          <button data-role-filter="admin">Admin</button>
+          <button data-role-filter="shared">Shared</button>
+        </div>
+        <span class="control-label">Device</span>
+        <div class="segmented-control" role="group" aria-label="Filter by device">
+          <button class="is-active" data-device-filter="all">All</button>
+          <button data-device-filter="mobile">Mobile</button>
+          <button data-device-filter="desktop">Desktop</button>
+        </div>
+        <button class="ghost-btn" id="annotations-toggle" aria-pressed="true">Hide notes</button>
+        <button class="ghost-btn" id="print-board">Print / PDF</button>
+      </div>
+    </div>
+    <div class="board-subbar">
+      <div class="legend">
+        <span><i class="swatch-accent"></i> Primary action / selected</span>
+        <span><i class="swatch-ink"></i> Structure / text</span>
+        <span><i class="swatch-line"></i> Borders / dividers</span>
+        <span>Grayscale wireframe · blue only for interaction</span>
+      </div>
+      <div>Mobile 390 × 844 · desktop 1440 × 900 spec, scaled to fit the board · click <b>Focus</b> for full size.</div>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro-grid">
+      <div class="panel">
+        <h2>A complete wireframe brief, not a finished visual design.</h2>
+        <p>This board maps the whole WaterTrack system: public onboarding, the 16 resident screens, the 7 BHW field screens, the 7 admin target areas (expanded into 11 frames) and the shared notification/sync states. It is built from the existing objectives: low-connectivity barangays, low-end Android phones, simple language, privacy-safe health data and a desktop console for the barangay admin.</p>
+        <ul>
+          <li><b>For review:</b> use the role and device filters to walk one persona at a time.</li>
+          <li><b>For Figma:</b> recreate the frames at 390 × 844 and 1440 × 900, then turn the repeated blocks into components.</li>
+          <li><b>For developers:</b> every frame lists its primary action and key states so empty, loading, error and offline behaviour is not forgotten.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>Figma handoff at a glance</h3>
+        <div class="spec-grid">
+          <div class="spec"><b>Mobile frame</b><span>390 × 844 · 16 px side margin · 8 pt spacing</span></div>
+          <div class="spec"><b>Desktop frame</b><span>1440 × 900 · 240 px sidebar · 1200 px content</span></div>
+          <div class="spec"><b>Type</b><span>Inter · 28/32 H1 · 20/24 H2 · 14/20 body · 12/16 caption</span></div>
+          <div class="spec"><b>Grid</b><span>4 pt baseline · 8 pt spacing · 16/24 px padding</span></div>
+          <div class="spec"><b>Touch</b><span>48 px minimum taps · 44 px inputs · 2 px focus ring</span></div>
+          <div class="spec"><b>Colour</b><span>Water blue #0288D1 · safe green · amber caution · red unsafe</span></div>
+        </div>
+        <p style="margin-top:10px">Build these as Figma components: AppBar, BottomNav, Sidebar, Button (4 variants), Input, Select, Textarea, Checkbox, Radio, Segmented, Chip, Badge, Card, StatTile, ListRow, Table, Tabs, Modal, Toast, EmptyState, Skeleton, Map, Chart, PhotoUpload, QRScanner, SMS card.</p>
+      </div>
+    </section>
+
+    <section class="panel flow-panel">
+      <h3>Three primary journeys</h3>
+      <div class="flow-grid">
+        <div class="flow">
+          <h3>Resident · daily water + report</h3>
+          <div class="flow-steps">
+            <span class="flow-step">Login</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Home</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Pulse</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Report</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Timeline</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Notifications</span>
+          </div>
+          <p style="margin:7px 0 0;font-size:10px">If offline: queue the report, show the offline chip, then sync automatically on reconnect.</p>
+        </div>
+        <div class="flow">
+          <h3>BHW · field work</h3>
+          <div class="flow-steps">
+            <span class="flow-step">Login</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Dashboard</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Scan QR</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Log test</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Sync</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Ticket</span>
+          </div>
+          <p style="margin:7px 0 0;font-size:10px">Every field form must work with one hand, in sunlight, with a weak signal and a small screen.</p>
+        </div>
+        <div class="flow">
+          <h3>Admin · triage to report</h3>
+          <div class="flow-steps">
+            <span class="flow-step">Login</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Overview</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Incident</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Assign</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Resolve</span><span class="flow-arrow">→</span>
+            <span class="flow-step">Reports</span>
+          </div>
+          <p style="margin:7px 0 0;font-size:10px">The admin console is desktop-first but must remain usable on a tablet during field visits.</p>
+        </div>
+      </div>
+    </section>
+
+    <div id="board"></div>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Wireframe focus view">
+    <div class="modal-card" id="modal-card"></div>
+  </div>
+
+  <script src="core.js"></script>
+  <script src="screens-public.js"></script>
+  <script src="screens-resident-a.js"></script>
+  <script src="screens-resident-b.js"></script>
+  <script src="screens-bhw.js"></script>
+  <script src="screens-admin.js"></script>
+  <script src="screens-shared.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

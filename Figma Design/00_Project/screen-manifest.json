@@ -1,0 +1,536 @@
+{
+  "project": "WaterTrack Mobile",
+  "source": "Expo Go app at D:/TRICODYN/mobile",
+  "frame": {
+    "width": 390,
+    "height": 844
+  },
+  "screens": [
+    {
+      "id": "auth-welcome",
+      "order": 1,
+      "title": "Welcome",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A00_Welcome",
+      "light": "03_Screens/Light/A00_Welcome.svg",
+      "dark": "03_Screens/Dark/A00_Welcome.svg",
+      "wire": "01_Wireframes/A00_Welcome.svg"
+    },
+    {
+      "id": "auth-login",
+      "order": 2,
+      "title": "Login",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A01_Login",
+      "light": "03_Screens/Light/A01_Login.svg",
+      "dark": "03_Screens/Dark/A01_Login.svg",
+      "wire": "01_Wireframes/A01_Login.svg"
+    },
+    {
+      "id": "auth-register",
+      "order": 3,
+      "title": "Register",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A02_Register",
+      "light": "03_Screens/Light/A02_Register.svg",
+      "dark": "03_Screens/Dark/A02_Register.svg",
+      "wire": "01_Wireframes/A02_Register.svg"
+    },
+    {
+      "id": "auth-otp",
+      "order": 4,
+      "title": "Verify number",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A03_OTP",
+      "light": "03_Screens/Light/A03_OTP.svg",
+      "dark": "03_Screens/Dark/A03_OTP.svg",
+      "wire": "01_Wireframes/A03_OTP.svg"
+    },
+    {
+      "id": "auth-forgot",
+      "order": 5,
+      "title": "Reset password",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A04_Forgot_Password",
+      "light": "03_Screens/Light/A04_Forgot_Password.svg",
+      "dark": "03_Screens/Dark/A04_Forgot_Password.svg",
+      "wire": "01_Wireframes/A04_Forgot_Password.svg"
+    },
+    {
+      "id": "auth-pending",
+      "order": 6,
+      "title": "Pending approval",
+      "role": "auth",
+      "roleLabel": "Auth",
+      "file": "A05_Pending_Approval",
+      "light": "03_Screens/Light/A05_Pending_Approval.svg",
+      "dark": "03_Screens/Dark/A05_Pending_Approval.svg",
+      "wire": "01_Wireframes/A05_Pending_Approval.svg"
+    },
+    {
+      "id": "resident-home",
+      "order": 7,
+      "title": "Resident home",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R00_Resident_Home",
+      "light": "03_Screens/Light/R00_Resident_Home.svg",
+      "dark": "03_Screens/Dark/R00_Resident_Home.svg",
+      "wire": "01_Wireframes/R00_Resident_Home.svg"
+    },
+    {
+      "id": "resident-explore",
+      "order": 8,
+      "title": "Resident explore",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R05_Resident_Explore",
+      "light": "03_Screens/Light/R05_Resident_Explore.svg",
+      "dark": "03_Screens/Dark/R05_Resident_Explore.svg",
+      "wire": "01_Wireframes/R05_Resident_Explore.svg"
+    },
+    {
+      "id": "resident-my-reports",
+      "order": 9,
+      "title": "My Reports",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R01_My_Reports",
+      "light": "03_Screens/Light/R01_My_Reports.svg",
+      "dark": "03_Screens/Dark/R01_My_Reports.svg",
+      "wire": "01_Wireframes/R01_My_Reports.svg"
+    },
+    {
+      "id": "resident-report",
+      "order": 10,
+      "title": "Report an issue",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R02_Report_Incident",
+      "light": "03_Screens/Light/R02_Report_Incident.svg",
+      "dark": "03_Screens/Dark/R02_Report_Incident.svg",
+      "wire": "01_Wireframes/R02_Report_Incident.svg"
+    },
+    {
+      "id": "resident-report-review",
+      "order": 11,
+      "title": "Review report",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R06_Report_Review",
+      "light": "03_Screens/Light/R06_Report_Review.svg",
+      "dark": "03_Screens/Dark/R06_Report_Review.svg",
+      "wire": "01_Wireframes/R06_Report_Review.svg"
+    },
+    {
+      "id": "resident-alerts",
+      "order": 12,
+      "title": "Resident alerts",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R03_Resident_Alerts",
+      "light": "03_Screens/Light/R03_Resident_Alerts.svg",
+      "dark": "03_Screens/Dark/R03_Resident_Alerts.svg",
+      "wire": "01_Wireframes/R03_Resident_Alerts.svg"
+    },
+    {
+      "id": "resident-profile",
+      "order": 13,
+      "title": "Resident profile",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R04_Resident_Profile",
+      "light": "03_Screens/Light/R04_Resident_Profile.svg",
+      "dark": "03_Screens/Dark/R04_Resident_Profile.svg",
+      "wire": "01_Wireframes/R04_Resident_Profile.svg"
+    },
+    {
+      "id": "resident-explore-empty",
+      "order": 14,
+      "title": "Explore · no matches",
+      "role": "resident",
+      "roleLabel": "Resident",
+      "file": "R07_Explore_Empty",
+      "light": "03_Screens/Light/R07_Explore_Empty.svg",
+      "dark": "03_Screens/Dark/R07_Explore_Empty.svg",
+      "wire": "01_Wireframes/R07_Explore_Empty.svg"
+    },
+    {
+      "id": "bhw-dashboard",
+      "order": 15,
+      "title": "BHW dashboard",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B00_BHW_Dashboard",
+      "light": "03_Screens/Light/B00_BHW_Dashboard.svg",
+      "dark": "03_Screens/Dark/B00_BHW_Dashboard.svg",
+      "wire": "01_Wireframes/B00_BHW_Dashboard.svg"
+    },
+    {
+      "id": "bhw-explore",
+      "order": 16,
+      "title": "BHW explore",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B05_BHW_Explore",
+      "light": "03_Screens/Light/B05_BHW_Explore.svg",
+      "dark": "03_Screens/Dark/B05_BHW_Explore.svg",
+      "wire": "01_Wireframes/B05_BHW_Explore.svg"
+    },
+    {
+      "id": "bhw-tasks",
+      "order": 17,
+      "title": "BHW tasks",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B01_BHW_Tasks",
+      "light": "03_Screens/Light/B01_BHW_Tasks.svg",
+      "dark": "03_Screens/Dark/B01_BHW_Tasks.svg",
+      "wire": "01_Wireframes/B01_BHW_Tasks.svg"
+    },
+    {
+      "id": "bhw-scan",
+      "order": 18,
+      "title": "Scan source QR",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B02_BHW_Scan_QR",
+      "light": "03_Screens/Light/B02_BHW_Scan_QR.svg",
+      "dark": "03_Screens/Dark/B02_BHW_Scan_QR.svg",
+      "wire": "01_Wireframes/B02_BHW_Scan_QR.svg"
+    },
+    {
+      "id": "bhw-alerts",
+      "order": 19,
+      "title": "BHW alerts",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B03_BHW_Alerts",
+      "light": "03_Screens/Light/B03_BHW_Alerts.svg",
+      "dark": "03_Screens/Dark/B03_BHW_Alerts.svg",
+      "wire": "01_Wireframes/B03_BHW_Alerts.svg"
+    },
+    {
+      "id": "bhw-profile",
+      "order": 20,
+      "title": "BHW profile",
+      "role": "bhw",
+      "roleLabel": "BHW",
+      "file": "B04_BHW_Profile",
+      "light": "03_Screens/Light/B04_BHW_Profile.svg",
+      "dark": "03_Screens/Dark/B04_BHW_Profile.svg",
+      "wire": "01_Wireframes/B04_BHW_Profile.svg"
+    },
+    {
+      "id": "admin-dashboard",
+      "order": 21,
+      "title": "Admin dashboard",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D00_Admin_Dashboard",
+      "light": "03_Screens/Light/D00_Admin_Dashboard.svg",
+      "dark": "03_Screens/Dark/D00_Admin_Dashboard.svg",
+      "wire": "01_Wireframes/D00_Admin_Dashboard.svg"
+    },
+    {
+      "id": "admin-explore",
+      "order": 22,
+      "title": "Admin explore",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D05_Admin_Explore",
+      "light": "03_Screens/Light/D05_Admin_Explore.svg",
+      "dark": "03_Screens/Dark/D05_Admin_Explore.svg",
+      "wire": "01_Wireframes/D05_Admin_Explore.svg"
+    },
+    {
+      "id": "admin-incidents",
+      "order": 23,
+      "title": "Admin incidents",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D01_Admin_Incidents",
+      "light": "03_Screens/Light/D01_Admin_Incidents.svg",
+      "dark": "03_Screens/Dark/D01_Admin_Incidents.svg",
+      "wire": "01_Wireframes/D01_Admin_Incidents.svg"
+    },
+    {
+      "id": "admin-reports",
+      "order": 24,
+      "title": "Admin reports",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D02_Admin_Reports",
+      "light": "03_Screens/Light/D02_Admin_Reports.svg",
+      "dark": "03_Screens/Dark/D02_Admin_Reports.svg",
+      "wire": "01_Wireframes/D02_Admin_Reports.svg"
+    },
+    {
+      "id": "admin-users",
+      "order": 25,
+      "title": "Admin users",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D03_Admin_Users",
+      "light": "03_Screens/Light/D03_Admin_Users.svg",
+      "dark": "03_Screens/Dark/D03_Admin_Users.svg",
+      "wire": "01_Wireframes/D03_Admin_Users.svg"
+    },
+    {
+      "id": "admin-more",
+      "order": 26,
+      "title": "Admin more",
+      "role": "admin",
+      "roleLabel": "Admin",
+      "file": "D04_Admin_More",
+      "light": "03_Screens/Light/D04_Admin_More.svg",
+      "dark": "03_Screens/Dark/D04_Admin_More.svg",
+      "wire": "01_Wireframes/D04_Admin_More.svg"
+    },
+    {
+      "id": "shared-report-success",
+      "order": 27,
+      "title": "Report submitted",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S18_Report_Success",
+      "light": "03_Screens/Light/S18_Report_Success.svg",
+      "dark": "03_Screens/Dark/S18_Report_Success.svg",
+      "wire": "01_Wireframes/S18_Report_Success.svg"
+    },
+    {
+      "id": "shared-rate-water",
+      "order": 28,
+      "title": "Rate water",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S00_Rate_Water",
+      "light": "03_Screens/Light/S00_Rate_Water.svg",
+      "dark": "03_Screens/Dark/S00_Rate_Water.svg",
+      "wire": "01_Wireframes/S00_Rate_Water.svg"
+    },
+    {
+      "id": "shared-incident-detail",
+      "order": 29,
+      "title": "Incident detail",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S02_Incident_Detail",
+      "light": "03_Screens/Light/S02_Incident_Detail.svg",
+      "dark": "03_Screens/Dark/S02_Incident_Detail.svg",
+      "wire": "01_Wireframes/S02_Incident_Detail.svg"
+    },
+    {
+      "id": "shared-notifications",
+      "order": 30,
+      "title": "Notifications",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S03_Notifications",
+      "light": "03_Screens/Light/S03_Notifications.svg",
+      "dark": "03_Screens/Dark/S03_Notifications.svg",
+      "wire": "01_Wireframes/S03_Notifications.svg"
+    },
+    {
+      "id": "shared-sources",
+      "order": 31,
+      "title": "Water sources",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S04_Water_Sources",
+      "light": "03_Screens/Light/S04_Water_Sources.svg",
+      "dark": "03_Screens/Dark/S04_Water_Sources.svg",
+      "wire": "01_Wireframes/S04_Water_Sources.svg"
+    },
+    {
+      "id": "shared-source-detail",
+      "order": 32,
+      "title": "Source detail",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S05_Source_Detail",
+      "light": "03_Screens/Light/S05_Source_Detail.svg",
+      "dark": "03_Screens/Dark/S05_Source_Detail.svg",
+      "wire": "01_Wireframes/S05_Source_Detail.svg"
+    },
+    {
+      "id": "shared-stations",
+      "order": 33,
+      "title": "Refilling stations",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S06_Refilling_Stations",
+      "light": "03_Screens/Light/S06_Refilling_Stations.svg",
+      "dark": "03_Screens/Dark/S06_Refilling_Stations.svg",
+      "wire": "01_Wireframes/S06_Refilling_Stations.svg"
+    },
+    {
+      "id": "shared-station-detail",
+      "order": 34,
+      "title": "Station detail",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S07_Station_Detail",
+      "light": "03_Screens/Light/S07_Station_Detail.svg",
+      "dark": "03_Screens/Dark/S07_Station_Detail.svg",
+      "wire": "01_Wireframes/S07_Station_Detail.svg"
+    },
+    {
+      "id": "shared-outages",
+      "order": 35,
+      "title": "Outage board",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S08_Outage_Board",
+      "light": "03_Screens/Light/S08_Outage_Board.svg",
+      "dark": "03_Screens/Dark/S08_Outage_Board.svg",
+      "wire": "01_Wireframes/S08_Outage_Board.svg"
+    },
+    {
+      "id": "shared-sanitation",
+      "order": 36,
+      "title": "Sanitation",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S09_Sanitation",
+      "light": "03_Screens/Light/S09_Sanitation.svg",
+      "dark": "03_Screens/Dark/S09_Sanitation.svg",
+      "wire": "01_Wireframes/S09_Sanitation.svg"
+    },
+    {
+      "id": "shared-sanitation-survey",
+      "order": 37,
+      "title": "Sanitation survey",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S10_Sanitation_Survey",
+      "light": "03_Screens/Light/S10_Sanitation_Survey.svg",
+      "dark": "03_Screens/Dark/S10_Sanitation_Survey.svg",
+      "wire": "01_Wireframes/S10_Sanitation_Survey.svg"
+    },
+    {
+      "id": "shared-health",
+      "order": 38,
+      "title": "Health watch",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S11_Health_Watch",
+      "light": "03_Screens/Light/S11_Health_Watch.svg",
+      "dark": "03_Screens/Dark/S11_Health_Watch.svg",
+      "wire": "01_Wireframes/S11_Health_Watch.svg"
+    },
+    {
+      "id": "shared-advisories",
+      "order": 39,
+      "title": "Advisories",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S12_Advisories",
+      "light": "03_Screens/Light/S12_Advisories.svg",
+      "dark": "03_Screens/Dark/S12_Advisories.svg",
+      "wire": "01_Wireframes/S12_Advisories.svg"
+    },
+    {
+      "id": "shared-sync",
+      "order": 40,
+      "title": "Sync center",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S13_Sync_Center",
+      "light": "03_Screens/Light/S13_Sync_Center.svg",
+      "dark": "03_Screens/Dark/S13_Sync_Center.svg",
+      "wire": "01_Wireframes/S13_Sync_Center.svg"
+    },
+    {
+      "id": "shared-purok-map",
+      "order": 41,
+      "title": "Purok map",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S14_Purok_Map",
+      "light": "03_Screens/Light/S14_Purok_Map.svg",
+      "dark": "03_Screens/Dark/S14_Purok_Map.svg",
+      "wire": "01_Wireframes/S14_Purok_Map.svg"
+    },
+    {
+      "id": "shared-admin-settings",
+      "order": 42,
+      "title": "Barangay settings",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S15_Admin_Settings",
+      "light": "03_Screens/Light/S15_Admin_Settings.svg",
+      "dark": "03_Screens/Dark/S15_Admin_Settings.svg",
+      "wire": "01_Wireframes/S15_Admin_Settings.svg"
+    },
+    {
+      "id": "shared-source-test",
+      "order": 43,
+      "title": "Source test",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S16_Source_Test",
+      "light": "03_Screens/Light/S16_Source_Test.svg",
+      "dark": "03_Screens/Dark/S16_Source_Test.svg",
+      "wire": "01_Wireframes/S16_Source_Test.svg"
+    },
+    {
+      "id": "shared-station-inspect",
+      "order": 44,
+      "title": "Station inspection",
+      "role": "shared",
+      "roleLabel": "Shared",
+      "file": "S17_Station_Inspection",
+      "light": "03_Screens/Light/S17_Station_Inspection.svg",
+      "dark": "03_Screens/Dark/S17_Station_Inspection.svg",
+      "wire": "01_Wireframes/S17_Station_Inspection.svg"
+    }
+  ],
+  "flows": [
+    {
+      "file": "Auth_Flow",
+      "title": "Auth & onboarding flow",
+      "subtitle": "Welcome → sign in or register → OTP → pending approval → role home."
+    },
+    {
+      "file": "Resident_Flow",
+      "title": "Resident flow",
+      "subtitle": "Home, Explore, report review and success, My Reports, alerts, profile, and shared detail screens."
+    },
+    {
+      "file": "BHW_Flow",
+      "title": "BHW flow",
+      "subtitle": "Field home, Explore, assigned tasks, QR scanning, source tests, and station inspections."
+    },
+    {
+      "file": "Admin_Flow",
+      "title": "Admin flow",
+      "subtitle": "Command overview, Explore, incident triage, reports, user approvals, and barangay settings."
+    },
+    {
+      "file": "Explore_Flow",
+      "title": "Explore & search flow",
+      "subtitle": "Role home → Explore → search, chips, grouped results, and role-scoped detail screens."
+    },
+    {
+      "file": "Report_Flow",
+      "title": "Report submission flow",
+      "subtitle": "Report form → review and confirm → submit → success ticket → detail or My Reports."
+    },
+    {
+      "file": "Shared_Screens_Flow",
+      "title": "Shared screen map",
+      "subtitle": "Screens reachable from multiple roles through the shared route group."
+    }
+  ],
+  "assets": {
+    "appIcons": "05_Assets/App Assets",
+    "fonts": "05_Assets/Fonts",
+    "icons": "05_Assets/Icons"
+  }
+}

@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>WaterTrack · Wireframe V2</title>
+  <style>
+    @font-face { font-family: 'Ionicons'; src: url('../04_Assets/Ionicons.ttf') format('truetype'); font-display: swap; }
+    :root { --bg:#F7F8FA; --paper:#FFFFFF; --ink:#3B424A; --muted:#858F99; --line:#D9DEE5; --water:#87929D; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    header { padding: 48px 40px 30px; background: var(--paper); border-bottom: 1px solid var(--line); }
+    .kicker { font-size: 11px; font-weight: 800; letter-spacing: 1.6px; color: var(--water); text-transform: uppercase; }
+    h1 { margin: 8px 0 6px; font-size: 34px; letter-spacing: -0.8px; }
+    header p { margin: 0; color: var(--muted); font-size: 15px; }
+    .meta { display:flex; gap: 18px; flex-wrap: wrap; margin-top: 18px; font-size: 12px; color: var(--muted); }
+    .meta b { color: var(--ink); }
+    main { padding: 32px 40px 70px; max-width: 1500px; margin: 0 auto; }
+    .toolbar { display:flex; gap: 10px; flex-wrap: wrap; margin-bottom: 24px; }
+    .toolbar a { text-decoration:none; color:var(--muted); border:1px solid var(--line); background:var(--paper); padding:9px 14px; border-radius:999px; font-size:12px; font-weight:700; }
+    .toolbar a:hover { color:var(--water); border-color:var(--water); }
+    section { margin: 34px 0 0; }
+    section h2 { font-size: 20px; margin: 0 0 4px; }
+    section .sub { color: var(--muted); font-size: 13px; margin-bottom: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 22px; }
+    .card { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+    .card .thumb { display:block; background: var(--bg); padding: 12px; }
+    .card img { width: 100%; height: auto; display:block; border-radius: 10px; }
+    .card .label { padding: 12px 14px 14px; }
+    .card .label b { display:block; font-size: 13px; }
+    .card .label span { display:block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+    .card .links { display:flex; gap:10px; margin-top:8px; }
+    .card .links a { color: var(--water); font-size: 11px; font-weight:700; text-decoration:none; }
+    .note { background: var(--paper); border:1px solid var(--line); border-left:4px solid var(--water); padding:16px 18px; border-radius:12px; color:var(--muted); font-size:13px; line-height:1.6; }
+    footer { padding: 30px 40px 50px; color: var(--muted); font-size: 12px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="kicker">Wireframe V2</div>
+    <h1>WaterTrack · Wireframe V2</h1>
+    <p>Grayscale structural review · 390 × 844 · all roles</p>
+    <div class="meta">
+      <span><b>44</b> screens</span>
+      <span><b>5</b> role groups</span>
+      <span><b>390 × 844</b> frame</span>
+      <span><b>Ionicons</b> icon set</span>
+      <span><b>7</b> flows</span>
+    </div>
+  </header>
+  <main>
+    <div class="toolbar">
+      <a href="#auth">Auth</a><a href="#resident">Resident</a><a href="#bhw">BHW</a><a href="#admin">Admin</a><a href="#shared">Shared</a>
+      <a href="#flows">Flows</a>
+      <a href="../README.md">README</a>
+    </div>
+    <div class="note">
+      These wireframes are structural only. They use the same screens, labels, and navigation as the current Expo Go app, including the latest resident reporting updates.
+    </div>
+    <section id="auth">
+          <h2>Auth</h2>
+          <div class="sub">6 screens</div>
+          <div class="grid">
+            <article class="card">
+                  <a class="thumb" href="../01_Wireframes/A00_Welcome.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A00_Welcome.svg" alt="Welcome"/></a>
+                  <div class="label">
+                    <b>Welcome</b>
+                    <span>A00_Welcome.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A00_Welcome.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/A01_Login.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A01_Login.svg" alt="Login"/></a>
+                  <div class="label">
+                    <b>Login</b>
+                    <span>A01_Login.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A01_Login.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/A02_Register.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A02_Register.svg" alt="Register"/></a>
+                  <div class="label">
+                    <b>Register</b>
+                    <span>A02_Register.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A02_Register.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/A03_OTP.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A03_OTP.svg" alt="Verify number"/></a>
+                  <div class="label">
+                    <b>Verify number</b>
+                    <span>A03_OTP.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A03_OTP.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/A04_Forgot_Password.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A04_Forgot_Password.svg" alt="Reset password"/></a>
+                  <div class="label">
+                    <b>Reset password</b>
+                    <span>A04_Forgot_Password.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A04_Forgot_Password.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/A05_Pending_Approval.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/A05_Pending_Approval.svg" alt="Pending approval"/></a>
+                  <div class="label">
+                    <b>Pending approval</b>
+                    <span>A05_Pending_Approval.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/A05_Pending_Approval.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article>
+          </div>
+        </section><section id="resident">
+          <h2>Resident</h2>
+          <div class="sub">8 screens</div>
+          <div class="grid">
+            <article class="card">
+                  <a class="thumb" href="../01_Wireframes/R00_Resident_Home.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R00_Resident_Home.svg" alt="Resident home"/></a>
+                  <div class="label">
+                    <b>Resident home</b>
+                    <span>R00_Resident_Home.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R00_Resident_Home.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R05_Resident_Explore.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R05_Resident_Explore.svg" alt="Resident explore"/></a>
+                  <div class="label">
+                    <b>Resident explore</b>
+                    <span>R05_Resident_Explore.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R05_Resident_Explore.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R01_My_Reports.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R01_My_Reports.svg" alt="My Reports"/></a>
+                  <div class="label">
+                    <b>My Reports</b>
+                    <span>R01_My_Reports.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R01_My_Reports.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R02_Report_Incident.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R02_Report_Incident.svg" alt="Report an issue"/></a>
+                  <div class="label">
+                    <b>Report an issue</b>
+                    <span>R02_Report_Incident.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R02_Report_Incident.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R06_Report_Review.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R06_Report_Review.svg" alt="Review report"/></a>
+                  <div class="label">
+                    <b>Review report</b>
+                    <span>R06_Report_Review.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R06_Report_Review.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R03_Resident_Alerts.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R03_Resident_Alerts.svg" alt="Resident alerts"/></a>
+                  <div class="label">
+                    <b>Resident alerts</b>
+                    <span>R03_Resident_Alerts.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R03_Resident_Alerts.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R04_Resident_Profile.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R04_Resident_Profile.svg" alt="Resident profile"/></a>
+                  <div class="label">
+                    <b>Resident profile</b>
+                    <span>R04_Resident_Profile.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R04_Resident_Profile.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/R07_Explore_Empty.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/R07_Explore_Empty.svg" alt="Explore · no matches"/></a>
+                  <div class="label">
+                    <b>Explore · no matches</b>
+                    <span>R07_Explore_Empty.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/R07_Explore_Empty.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article>
+          </div>
+        </section><section id="bhw">
+          <h2>BHW</h2>
+          <div class="sub">6 screens</div>
+          <div class="grid">
+            <article class="card">
+                  <a class="thumb" href="../01_Wireframes/B00_BHW_Dashboard.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B00_BHW_Dashboard.svg" alt="BHW dashboard"/></a>
+                  <div class="label">
+                    <b>BHW dashboard</b>
+                    <span>B00_BHW_Dashboard.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B00_BHW_Dashboard.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/B05_BHW_Explore.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B05_BHW_Explore.svg" alt="BHW explore"/></a>
+                  <div class="label">
+                    <b>BHW explore</b>
+                    <span>B05_BHW_Explore.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B05_BHW_Explore.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/B01_BHW_Tasks.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B01_BHW_Tasks.svg" alt="BHW tasks"/></a>
+                  <div class="label">
+                    <b>BHW tasks</b>
+                    <span>B01_BHW_Tasks.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B01_BHW_Tasks.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/B02_BHW_Scan_QR.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B02_BHW_Scan_QR.svg" alt="Scan source QR"/></a>
+                  <div class="label">
+                    <b>Scan source QR</b>
+                    <span>B02_BHW_Scan_QR.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B02_BHW_Scan_QR.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/B03_BHW_Alerts.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B03_BHW_Alerts.svg" alt="BHW alerts"/></a>
+                  <div class="label">
+                    <b>BHW alerts</b>
+                    <span>B03_BHW_Alerts.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B03_BHW_Alerts.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/B04_BHW_Profile.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/B04_BHW_Profile.svg" alt="BHW profile"/></a>
+                  <div class="label">
+                    <b>BHW profile</b>
+                    <span>B04_BHW_Profile.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/B04_BHW_Profile.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article>
+          </div>
+        </section><section id="admin">
+          <h2>Admin</h2>
+          <div class="sub">6 screens</div>
+          <div class="grid">
+            <article class="card">
+                  <a class="thumb" href="../01_Wireframes/D00_Admin_Dashboard.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D00_Admin_Dashboard.svg" alt="Admin dashboard"/></a>
+                  <div class="label">
+                    <b>Admin dashboard</b>
+                    <span>D00_Admin_Dashboard.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D00_Admin_Dashboard.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/D05_Admin_Explore.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D05_Admin_Explore.svg" alt="Admin explore"/></a>
+                  <div class="label">
+                    <b>Admin explore</b>
+                    <span>D05_Admin_Explore.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D05_Admin_Explore.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/D01_Admin_Incidents.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D01_Admin_Incidents.svg" alt="Admin incidents"/></a>
+                  <div class="label">
+                    <b>Admin incidents</b>
+                    <span>D01_Admin_Incidents.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D01_Admin_Incidents.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/D02_Admin_Reports.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D02_Admin_Reports.svg" alt="Admin reports"/></a>
+                  <div class="label">
+                    <b>Admin reports</b>
+                    <span>D02_Admin_Reports.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D02_Admin_Reports.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/D03_Admin_Users.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D03_Admin_Users.svg" alt="Admin users"/></a>
+                  <div class="label">
+                    <b>Admin users</b>
+                    <span>D03_Admin_Users.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D03_Admin_Users.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/D04_Admin_More.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/D04_Admin_More.svg" alt="Admin more"/></a>
+                  <div class="label">
+                    <b>Admin more</b>
+                    <span>D04_Admin_More.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/D04_Admin_More.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article>
+          </div>
+        </section><section id="shared">
+          <h2>Shared</h2>
+          <div class="sub">18 screens</div>
+          <div class="grid">
+            <article class="card">
+                  <a class="thumb" href="../01_Wireframes/S18_Report_Success.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S18_Report_Success.svg" alt="Report submitted"/></a>
+                  <div class="label">
+                    <b>Report submitted</b>
+                    <span>S18_Report_Success.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S18_Report_Success.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S00_Rate_Water.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S00_Rate_Water.svg" alt="Rate water"/></a>
+                  <div class="label">
+                    <b>Rate water</b>
+                    <span>S00_Rate_Water.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S00_Rate_Water.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S02_Incident_Detail.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S02_Incident_Detail.svg" alt="Incident detail"/></a>
+                  <div class="label">
+                    <b>Incident detail</b>
+                    <span>S02_Incident_Detail.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S02_Incident_Detail.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S03_Notifications.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S03_Notifications.svg" alt="Notifications"/></a>
+                  <div class="label">
+                    <b>Notifications</b>
+                    <span>S03_Notifications.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S03_Notifications.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S04_Water_Sources.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S04_Water_Sources.svg" alt="Water sources"/></a>
+                  <div class="label">
+                    <b>Water sources</b>
+                    <span>S04_Water_Sources.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S04_Water_Sources.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S05_Source_Detail.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S05_Source_Detail.svg" alt="Source detail"/></a>
+                  <div class="label">
+                    <b>Source detail</b>
+                    <span>S05_Source_Detail.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S05_Source_Detail.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S06_Refilling_Stations.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S06_Refilling_Stations.svg" alt="Refilling stations"/></a>
+                  <div class="label">
+                    <b>Refilling stations</b>
+                    <span>S06_Refilling_Stations.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S06_Refilling_Stations.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S07_Station_Detail.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S07_Station_Detail.svg" alt="Station detail"/></a>
+                  <div class="label">
+                    <b>Station detail</b>
+                    <span>S07_Station_Detail.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S07_Station_Detail.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S08_Outage_Board.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S08_Outage_Board.svg" alt="Outage board"/></a>
+                  <div class="label">
+                    <b>Outage board</b>
+                    <span>S08_Outage_Board.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S08_Outage_Board.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S09_Sanitation.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S09_Sanitation.svg" alt="Sanitation"/></a>
+                  <div class="label">
+                    <b>Sanitation</b>
+                    <span>S09_Sanitation.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S09_Sanitation.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S10_Sanitation_Survey.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S10_Sanitation_Survey.svg" alt="Sanitation survey"/></a>
+                  <div class="label">
+                    <b>Sanitation survey</b>
+                    <span>S10_Sanitation_Survey.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S10_Sanitation_Survey.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S11_Health_Watch.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S11_Health_Watch.svg" alt="Health watch"/></a>
+                  <div class="label">
+                    <b>Health watch</b>
+                    <span>S11_Health_Watch.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S11_Health_Watch.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S12_Advisories.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S12_Advisories.svg" alt="Advisories"/></a>
+                  <div class="label">
+                    <b>Advisories</b>
+                    <span>S12_Advisories.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S12_Advisories.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S13_Sync_Center.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S13_Sync_Center.svg" alt="Sync center"/></a>
+                  <div class="label">
+                    <b>Sync center</b>
+                    <span>S13_Sync_Center.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S13_Sync_Center.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S14_Purok_Map.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S14_Purok_Map.svg" alt="Purok map"/></a>
+                  <div class="label">
+                    <b>Purok map</b>
+                    <span>S14_Purok_Map.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S14_Purok_Map.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S15_Admin_Settings.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S15_Admin_Settings.svg" alt="Barangay settings"/></a>
+                  <div class="label">
+                    <b>Barangay settings</b>
+                    <span>S15_Admin_Settings.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S15_Admin_Settings.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S16_Source_Test.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S16_Source_Test.svg" alt="Source test"/></a>
+                  <div class="label">
+                    <b>Source test</b>
+                    <span>S16_Source_Test.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S16_Source_Test.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article><article class="card">
+                  <a class="thumb" href="../01_Wireframes/S17_Station_Inspection.svg" target="_blank"><img loading="lazy" src="../01_Wireframes/S17_Station_Inspection.svg" alt="Station inspection"/></a>
+                  <div class="label">
+                    <b>Station inspection</b>
+                    <span>S17_Station_Inspection.svg</span>
+                    <div class="links">
+                      <a href="../01_Wireframes/S17_Station_Inspection.svg" target="_blank">Open</a>
+                      
+                    </div>
+                  </div>
+                </article>
+          </div>
+        </section>
+    <section id="flows">
+      <h2>Navigation flows</h2>
+      <div class="sub">7 role and shared flows</div>
+      <div class="grid">
+        <article class="card">
+              <a class="thumb" href="../02_Flows/Auth_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Auth_Flow.svg" alt="Auth & onboarding flow"/></a>
+              <div class="label"><b>Auth & onboarding flow</b><span>Auth_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/Resident_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Resident_Flow.svg" alt="Resident flow"/></a>
+              <div class="label"><b>Resident flow</b><span>Resident_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/BHW_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/BHW_Flow.svg" alt="BHW flow"/></a>
+              <div class="label"><b>BHW flow</b><span>BHW_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/Admin_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Admin_Flow.svg" alt="Admin flow"/></a>
+              <div class="label"><b>Admin flow</b><span>Admin_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/Explore_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Explore_Flow.svg" alt="Explore & search flow"/></a>
+              <div class="label"><b>Explore & search flow</b><span>Explore_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/Report_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Report_Flow.svg" alt="Report submission flow"/></a>
+              <div class="label"><b>Report submission flow</b><span>Report_Flow.svg</span></div>
+            </article><article class="card">
+              <a class="thumb" href="../02_Flows/Shared_Screens_Flow.svg" target="_blank"><img loading="lazy" src="../02_Flows/Shared_Screens_Flow.svg" alt="Shared screen map"/></a>
+              <div class="label"><b>Shared screen map</b><span>Shared_Screens_Flow.svg</span></div>
+            </article>
+      </div>
+    </section>
+    <section>
+      <h2>Components</h2>
+      <div class="sub">Shared primitives and tokens</div>
+      <div class="grid">
+        <article class="card"><a class="thumb" href="../03_Components/Component_Library_Wireframe.svg" target="_blank"><img loading="lazy" src="../03_Components/Component_Library_Wireframe.svg" alt="Component library"/></a><div class="label"><b>Wireframe components</b><span>SVG</span></div></article>
+        
+      </div>
+    </section>
+  </main>
+  <footer>WaterTrack · Barangay San Isidro · Wireframe V2 · generated from the current Expo Go app</footer>
+</body>
+</html>

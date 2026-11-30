@@ -1,0 +1,271 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   WaterTrack design tokens
+   Everything is driven from CSS variables so light/dark mode is a one-attribute
+   switch on <html data-theme="...">. Values are plain hex/rgb so they can be
+   consumed by Tailwind (theme.extend.colors -> var(--wt-*)).
+   ========================================================================== */
+@layer base {
+  :root {
+    --wt-canvas: #f4fafd;
+    --wt-surface: #ffffff;
+    --wt-raised: #ffffff;
+    --wt-line: #dce8ef;
+    --wt-ink: #0a2a3b;
+    --wt-muted: #56707f;
+    --wt-faint: #8a9ba6;
+    --wt-overlay: rgba(10, 42, 59, 0.45);
+    --wt-map-tile: 'light';
+
+    color-scheme: light;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  [data-theme='dark'] {
+    --wt-canvas: #071a24;
+    --wt-surface: #0c2634;
+    --wt-raised: #113142;
+    --wt-line: #1d4356;
+    --wt-ink: #e8f4fa;
+    --wt-muted: #9cb6c4;
+    --wt-faint: #6f8b99;
+    --wt-overlay: rgba(0, 0, 0, 0.6);
+    --wt-map-tile: 'dark';
+
+    color-scheme: dark;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    margin: 0;
+    min-height: 100dvh;
+    overscroll-behavior-y: none;
+    /* Respect notches / gesture bars on Android & iOS */
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-semibold tracking-tight text-ink;
+    text-wrap: balance;
+  }
+
+  /* Visible focus for keyboard + accessibility switch users */
+  :focus-visible {
+    outline: 3px solid #0288d1;
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+
+  button,
+  [role='button'] {
+    touch-action: manipulation;
+  }
+
+  /* Hide number-input spinners (pH / turbidity fields look cleaner) */
+  input[type='number']::-webkit-outer-spin-button,
+  input[type='number']::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+
+  ::selection {
+    background: #0288d1;
+    color: #fff;
+  }
+}
+
+@layer components {
+  .wt-card {
+    @apply rounded-2xl border border-line bg-surface shadow-card;
+  }
+
+  .wt-tap {
+    @apply min-h-tap min-w-tap select-none;
+  }
+
+  /* Screen shell used by every route: mobile-first column, centered on desktop */
+  .wt-screen {
+    @apply mx-auto w-full max-w-app px-4 pb-28 pt-3;
+  }
+
+  .wt-admin-shell {
+    @apply mx-auto w-full max-w-content px-4 pb-16 pt-4 md:px-6 lg:px-8;
+  }
+
+  .wt-label {
+    @apply mb-1.5 block text-sm font-medium text-muted;
+  }
+
+  .wt-input {
+    @apply min-h-tap w-full rounded-xl border border-line bg-raised px-3.5 py-2.5 text-base
+      text-ink placeholder:text-faint focus:border-brand-500 focus:outline-none
+      focus:ring-4 focus:ring-brand-500/15 disabled:opacity-60;
+  }
+
+  .wt-btn {
+    @apply wt-tap inline-flex items-center justify-center gap-2 rounded-xl px-4 text-base
+      font-semibold transition active:scale-[0.985] disabled:pointer-events-none
+      disabled:opacity-50;
+  }
+
+  .wt-btn-primary {
+    @apply wt-btn bg-brand-500 text-white shadow-card hover:bg-brand-600;
+  }
+
+  .wt-btn-secondary {
+    @apply wt-btn border border-line bg-surface text-ink hover:bg-canvas;
+  }
+
+  .wt-btn-ghost {
+    @apply wt-btn text-brand-600 hover:bg-brand-50 dark:hover:bg-brand-900/40;
+  }
+
+  .wt-badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .wt-divider {
+    @apply my-4 border-t border-line;
+  }
+
+  .wt-skeleton {
+    @apply relative overflow-hidden rounded-xl bg-nodata-soft;
+  }
+  .wt-skeleton::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background-image: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.6),
+      transparent
+    );
+    animation: shimmer 1.4s infinite;
+  }
+
+  /* Enterprise-grade table for the admin dashboard */
+  .wt-table {
+    @apply w-full border-collapse text-left text-sm;
+  }
+  .wt-table th {
+    @apply sticky top-0 z-10 whitespace-nowrap border-b border-line bg-canvas px-3 py-2.5
+      text-xs font-semibold uppercase tracking-wide text-muted backdrop-blur;
+  }
+  .wt-table td {
+    @apply border-b border-line px-3 py-3 align-middle text-ink;
+  }
+  .wt-table tbody tr:hover {
+    @apply bg-brand-50/60 dark:bg-brand-900/20;
+  }
+}
+
+@layer utilities {
+  .wt-no-scrollbar {
+    scrollbar-width: none;
+  }
+  .wt-no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .wt-safe-bottom {
+    padding-bottom: max(1rem, env(safe-area-inset-bottom));
+  }
+  .wt-safe-top {
+    padding-top: max(0.5rem, env(safe-area-inset-top));
+  }
+  .wt-line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .wt-grain {
+    background-image: radial-gradient(
+        circle at 20% 15%,
+        rgba(255, 255, 255, 0.22),
+        transparent 42%
+      ),
+      radial-gradient(circle at 85% 8%, rgba(255, 255, 255, 0.14), transparent 38%);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Leaflet overrides: our own zoom control, dark-mode tiles, and a heat map
+   layer that must sit under our markers but above the basemap.
+   -------------------------------------------------------------------------- */
+.leaflet-container {
+  font-family: inherit;
+  background: var(--wt-canvas);
+  z-index: 0;
+}
+.leaflet-control-attribution {
+  font-size: 9px !important;
+  background: rgba(255, 255, 255, 0.72) !important;
+}
+[data-theme='dark'] .leaflet-control-attribution {
+  background: rgba(7, 26, 36, 0.72) !important;
+  color: #9cb6c4 !important;
+}
+[data-theme='dark'] .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.92) contrast(0.92) saturate(0.75);
+}
+.leaflet-bar a,
+.leaflet-bar a:hover {
+  color: #0a2a3b;
+}
+.wt-map-canvas {
+  background-color: #e8f3f8;
+  background-image:
+    linear-gradient(rgba(2, 136, 209, 0.07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(2, 136, 209, 0.07) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+[data-theme='dark'] .wt-map-canvas {
+  background-color: #082430;
+  background-image:
+    linear-gradient(rgba(87, 189, 234, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(87, 189, 234, 0.08) 1px, transparent 1px);
+}
+.wt-map-marker {
+  background: transparent;
+  border: 0;
+}
+.wt-map-pin {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px 999px 999px 2px;
+  transform: rotate(-45deg);
+  border: 2.5px solid #fff;
+  box-shadow: 0 3px 10px rgba(3, 47, 69, 0.35);
+  color: #fff;
+  font-weight: 700;
+}
+.wt-map-pin > span {
+  transform: rotate(45deg);
+  font-size: 12px;
+  line-height: 1;
+}
+
+
+@media print {
+  .wt-no-print {
+    display: none !important;
+  }
+}
