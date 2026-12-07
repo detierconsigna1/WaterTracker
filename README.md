@@ -43,6 +43,8 @@ IndexedDB on first load.
 | [`docs/figma-preview/index.html`](docs/figma-preview/index.html) | High-fidelity Figma preview — all 41 frames, print/PDF ready |
 | [`figma-plugin/README.md`](figma-plugin/README.md) | Figma Desktop plugin — generates one organized All screens board |
 | [`AI_DISCLOSURE_LOG.md`](AI_DISCLOSURE_LOG.md) | AI tools, models, verbatim prompts, review/testing notes, and contribution-verification status |
+| [`android/README.md`](android/README.md) | Native Android APK — build steps, Gemini setup, architecture, and verification status |
+| [`android/AI_LOG.md`](android/AI_LOG.md) | ITMSD 1 prompt and verification log for the Android app |
 
 ## AI disclosure
 
@@ -51,6 +53,21 @@ Parts of WaterTrack were developed with AI assistance through OpenCode. The
 44 project-related prompt submissions (40 distinct texts), the components
 that received assistance, the review and testing process, and the contribution
 records that still require team verification.
+
+## Native Android final project (ITMSD 1)
+
+`android/` contains **WaterTrack AI**, a native Kotlin + Jetpack Compose app for
+the ITMSD 1 final project. It uses the Gemini API for a domain chatbot and an
+embedded household safety-plan flow, stores chat and plans in SQLite, and keeps
+the API key in the Android Keystore.
+
+- **Build:** `cd android` then `.\gradlew.bat assembleRelease`
+- **APK:** `dist/Consigna_WaterTrackAI.apk` (built locally; not committed)
+- **Guide:** [`android/README.md`](android/README.md)
+- **Prompt/verification log:** [`android/AI_LOG.md`](android/AI_LOG.md)
+
+The APK is signed with a local release key that is excluded from Git. Without a
+Gemini key the app runs in clearly labelled Demo Mode.
 
 ## Database
 
