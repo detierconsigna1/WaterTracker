@@ -152,7 +152,7 @@ private fun SplashScreen() {
             )
             Spacer(Modifier.height(12.dp))
             Text(
-                text = "WaterTrack AI",
+                text = "WaterTrack",
                 style = MaterialTheme.typography.titleLarge,
                 fontWeight = FontWeight.Bold,
             )

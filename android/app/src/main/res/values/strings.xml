@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">WaterTrack AI</string>
+    <string name="app_name">WaterTrack</string>
     <string name="app_tagline">Clean water guidance for every barangay household</string>
 </resources>

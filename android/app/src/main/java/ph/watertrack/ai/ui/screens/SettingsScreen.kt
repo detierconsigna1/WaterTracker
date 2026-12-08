@@ -251,7 +251,7 @@ fun SettingsScreen(vm: AppViewModel) {
         }
 
         SectionCard(
-            title = "About WaterTrack AI",
+            title = "About WaterTrack",
             subtitle = "ITMSD 1 Final Project",
         ) {
             Text(
@@ -273,7 +273,7 @@ fun SettingsScreen(vm: AppViewModel) {
             )
             Spacer(Modifier.height(8.dp))
             Text(
-                text = "WaterTrack AI gives general water-safety guidance. It is not a medical device and does not replace a water test or a health worker.",
+                text = "WaterTrack gives general water-safety guidance. It is not a medical device and does not replace a water test or a health worker.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

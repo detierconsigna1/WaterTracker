@@ -65,7 +65,7 @@ fun OnboardingScreen(settings: AppSettings, onStart: () -> Unit) {
             }
             Spacer(Modifier.height(20.dp))
             Text(
-                text = "WaterTrack AI",
+                text = "WaterTrack",
                 style = MaterialTheme.typography.headlineMedium,
                 fontWeight = FontWeight.Bold,
                 textAlign = TextAlign.Center,

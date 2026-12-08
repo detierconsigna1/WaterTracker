@@ -1,8 +1,8 @@
-# AI Prompt & Verification Log — WaterTrack AI (Android)
+# AI Prompt & Verification Log — WaterTrack (Android)
 
 | Field | Value |
 | --- | --- |
-| Project | WaterTrack AI — native Android water-safety assistant |
+| Project | WaterTrack — native Android water-safety assistant |
 | Course | ITMSD 1 — Final Project |
 | Student | ______________________________ (fill before submission) |
 | Build date | 2026-12-08 |
@@ -36,7 +36,7 @@
 
 **P3 — Consolidated implementation brief used to scaffold the app**
 
-> Build “WaterTrack AI”, a native Android app in Kotlin + Jetpack Compose (Material 3, minSdk 26). Include onboarding, a home dashboard, a Gemini chatbot with quick prompts and topic guardrails, an embedded household safety-plan flow with JSON-schema output, history, and settings. Persist chat and plans in SQLite. Store the Gemini key in the Android Keystore through a Settings screen. Label Demo Mode clearly. Use the Gemini REST endpoint with `x-goog-api-key`, loading/error/retry states, and a custom launcher icon.
+> Build “WaterTrack”, a native Android app in Kotlin + Jetpack Compose (Material 3, minSdk 26). Include onboarding, a home dashboard, a Gemini chatbot with quick prompts and topic guardrails, an embedded household safety-plan flow with JSON-schema output, history, and settings. Persist chat and plans in SQLite. Store the Gemini key in the Android Keystore through a Settings screen. Label Demo Mode clearly. Use the Gemini REST endpoint with `x-goog-api-key`, loading/error/retry states, and a custom launcher icon.
 
 **P4 — Build and verification brief**
 
@@ -62,9 +62,10 @@ Completed locally:
 - `gradlew testDebugUnitTest` — **3 tests, 0 failures, 0 errors**: demo chat label, demo safety-plan sections, and structured JSON parsing.
 - `gradlew assembleDebug` — success.
 - `gradlew assembleRelease` — success, signed with the release key.
-- `aapt dump badging` — package `ph.watertrack.ai`, label **WaterTrack AI**, minSdk 26, targetSdk 36, launchable activity `ph.watertrack.ai.MainActivity`.
-- `apksigner verify --print-certs` — signature valid; certificate DN `CN=WaterTrack AI, OU=ITMSD 1, O=DOrSU, L=Mati, ST=Davao Oriental, C=PH`.
-- APK size **13.11 MB**; SHA-256 `C6FA68A951A9F203988812407630289DE2666C2022DD8B65B21436AD861CC2AC`.
+- `aapt dump badging` — package `ph.watertrack.ai`, label **WaterTrack**, minSdk 26, targetSdk 36, launchable activity `ph.watertrack.ai.MainActivity`.
+- `apksigner verify --print-certs` — signature valid; certificate DN `CN=WaterTrack AI, OU=ITMSD 1, O=DOrSU, L=Mati, ST=Davao Oriental, C=PH` (the signing certificate was generated before the label rebrand and is unchanged).
+- APK size **13.11 MB** (13,744,715 bytes); SHA-256 `2F6A43BADB79338F537CC63C5BA49350E18E12204E7A7839727FBE18481E0A07`.
+- Launcher/app label is **WaterTrack** (rebranded from the earlier working name; package id remains `ph.watertrack.ai`).
 - No API key is hardcoded. `local.properties`, `keystore.properties`, and `keystore/` are gitignored.
 
 **Not yet completed — requires a physical phone or emulator:**

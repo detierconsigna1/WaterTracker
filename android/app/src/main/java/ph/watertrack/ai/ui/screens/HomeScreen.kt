@@ -56,7 +56,7 @@ fun HomeScreen(vm: AppViewModel, onNavigate: (String) -> Unit) {
             ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "WaterTrack AI",
+                        text = "WaterTrack",
                         style = MaterialTheme.typography.headlineSmall,
                         fontWeight = FontWeight.Bold,
                     )
@@ -128,7 +128,7 @@ fun HomeScreen(vm: AppViewModel, onNavigate: (String) -> Unit) {
 
         item {
             Text(
-                text = "WaterTrack AI provides general guidance, not medical advice. For severe symptoms, contact your barangay health worker or a doctor.",
+                text = "WaterTrack provides general guidance, not medical advice. For severe symptoms, contact your barangay health worker or a doctor.",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
@@ -182,7 +182,7 @@ private fun HeroCard(isDemo: Boolean, onAsk: () -> Unit) {
                     modifier = Modifier.size(18.dp),
                 )
                 Spacer(Modifier.width(8.dp))
-                Text("Ask WaterTrack AI")
+                Text("Ask WaterTrack")
             }
         }
     }

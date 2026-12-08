@@ -1,4 +1,4 @@
-# WaterTrack AI — Native Android App
+# WaterTrack — Native Android App
 
 Native Android version of WaterTrack for the **ITMSD 1 Final Project**. It is a
 separate deliverable from the React/Vite PWA at the repository root.

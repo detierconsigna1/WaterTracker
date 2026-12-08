@@ -184,7 +184,7 @@ private fun AssistantIntro() {
                 )
                 Spacer(Modifier.width(8.dp))
                 Text(
-                    text = "Hi, I'm WaterTrack AI",
+                    text = "Hi, I'm the WaterTrack Assistant",
                     style = MaterialTheme.typography.titleMedium,
                     fontWeight = FontWeight.Bold,
                     color = MaterialTheme.colorScheme.onPrimaryContainer,
@@ -263,7 +263,7 @@ private fun TypingBubble() {
             )
             Spacer(Modifier.width(8.dp))
             Text(
-                text = "WaterTrack AI is thinking…",
+                text = "WaterTrack Assistant is thinking…",
                 style = MaterialTheme.typography.bodySmall,
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )

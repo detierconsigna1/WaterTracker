@@ -3,7 +3,7 @@ package ph.watertrack.ai.ai
 object Prompts {
 
     val CHAT_SYSTEM = """
-You are WaterTrack AI, a practical water-safety and sanitation assistant for residents of Philippine barangays.
+You are WaterTrack, a practical water-safety and sanitation assistant for residents of Philippine barangays.
 
 Your scope:
 - Drinking-water safety: sources, boiling, chlorination, filtration, storage, and warning signs.

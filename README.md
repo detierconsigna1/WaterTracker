@@ -56,7 +56,7 @@ records that still require team verification.
 
 ## Native Android final project (ITMSD 1)
 
-`android/` contains **WaterTrack AI**, a native Kotlin + Jetpack Compose app for
+`android/` contains **WaterTrack**, a native Kotlin + Jetpack Compose app for
 the ITMSD 1 final project. It uses the Gemini API for a domain chatbot and an
 embedded household safety-plan flow, stores chat and plans in SQLite, and keeps
 the API key in the Android Keystore.
