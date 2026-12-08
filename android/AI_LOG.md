@@ -6,7 +6,7 @@
 | Course | ITMSD 1 — Final Project |
 | Student | ______________________________ (fill before submission) |
 | Build date | 2026-12-08 |
-| APK | `Consigna_WaterTrackAI.apk` |
+| APK | `Consigna_WaterTrack.apk` (final; working name in P2/P4 was `Consigna_WaterTrackAI.apk`) |
 | Package / version | `ph.watertrack.ai` / 1.0 (versionCode 1) |
 | Minimum Android | 8.0 (API 26), target API 36 |
 

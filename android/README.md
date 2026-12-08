@@ -11,7 +11,7 @@ separate deliverable from the React/Vite PWA at the repository root.
 | **Security** | Gemini key encrypted with an AES-256 Android Keystore key |
 | **Min / target SDK** | 26 (Android 8.0) / 36 |
 | **Package** | `ph.watertrack.ai` |
-| **APK** | `Consigna_WaterTrackAI.apk` (built locally, not committed) |
+| **APK** | `Consigna_WaterTrack.apk` (built locally, not committed) |
 
 ## Screens
 
@@ -52,7 +52,7 @@ Outputs:
 The final renamed copy used for submission is:
 
 ```
-dist/Consigna_WaterTrackAI.apk
+dist/Consigna_WaterTrack.apk
 ```
 
 ## Add a Gemini API key

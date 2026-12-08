@@ -62,7 +62,7 @@ embedded household safety-plan flow, stores chat and plans in SQLite, and keeps
 the API key in the Android Keystore.
 
 - **Build:** `cd android` then `.\gradlew.bat assembleRelease`
-- **APK:** `dist/Consigna_WaterTrackAI.apk` (built locally; not committed)
+- **APK:** `dist/Consigna_WaterTrack.apk` (built locally; not committed)
 - **Guide:** [`android/README.md`](android/README.md)
 - **Prompt/verification log:** [`android/AI_LOG.md`](android/AI_LOG.md)
 
